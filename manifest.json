@@ -1,0 +1,37 @@
+{
+  "business": "Ti Nails",
+  "vertical": "beauty",
+  "category": "Nail salon",
+  "city": "Hyattsville MD",
+  "slug": "ti-nails",
+  "art_direction": "Ink + lilac lash/nail studio; editorial polish",
+  "theme_key": "ink-lilac",
+  "layout_variant": 1,
+  "colors": {
+    "ink": "#1A1424",
+    "paper": "#F8F6FC",
+    "accent": "#7C5CBF",
+    "secondary": "#F0A202"
+  },
+  "assumptions": [
+    "Hours are placeholders \u2014 owner confirms real schedule",
+    "Prices/menus are placeholders for layout",
+    "Gallery slots need real photos",
+    "Map uses Google Maps directions link"
+  ],
+  "placeholders_for_client": [
+    "Confirmed business hours",
+    "Real prices / menu items",
+    "Photos for gallery slots",
+    "Optional: social links"
+  ],
+  "contact": {
+    "phone": "(301) 559-9828",
+    "address": "5611 Sargent Rd, Hyattsville MD 20782",
+    "email": "thenhan1932@yahoo.com"
+  },
+  "deploy": {
+    "primary": "replit-static",
+    "also_compatible": "github-pages"
+  }
+}
